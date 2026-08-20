@@ -1,0 +1,7 @@
+# Ignore backups
+index (1)_backup.html
+
+# Ignore system files
+Thumbs.db
+.DS_Store
+desktop.ini
